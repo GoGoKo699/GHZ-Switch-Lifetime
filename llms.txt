@@ -1,0 +1,13 @@
+# How long must a GHZ switch remember a link?
+
+[Overview](README.md) compares positive throughput, critical slowdown and rare fusion in a growing star network.
+
+- [Experiment and theorem](science/README.md) specifies independent arrivals, hard lifetimes, time averages and the all-user measurement.
+- [Interval accounting](science/intervals.md) explains why simultaneous snapshots can overestimate service.
+- [Positive rate](science/rate.md) derives the subcritical formula by matching a binomial obstruction with a causal schedule.
+- [Transition](science/transition.md) proves the inverse logarithm and the relative rare-event asymptotic.
+- [Learning guide](learning/README.md) and [30 milestones](learning/milestones.md) connect Bell-pair measurements to queueing.
+- [Sources](references/README.md) and [bibliography](references/references.bib) describe the comparison with earlier models.
+- [Checks](verification/README.md) and [Python code](verification/check.py) reproduce finite examples.
+
+Each service consumes one unaltered live pair per arm. The proof allows unlimited buffers and uses no intermediate fusion. The critical sequence has the specified exponential arm count rounded up.
