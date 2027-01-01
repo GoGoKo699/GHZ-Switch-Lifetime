@@ -14,6 +14,6 @@ The related [quantum repeater memory model](https://github.com/GoGoKo699/Quantum
 
 The proof uses the binomial mass formula, Stirling's estimate, Markov's and Chebyshev's inequalities, and independence of arm arrivals. The oldest-first certificate, contact calculation and retry estimates are derived in the [scientific account](../science/README.md).
 
-John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/`watrous/TQI/), Cambridge University Press, 2018. The [learning guide](../learning/README.md) uses the author's draft for states and measurements before deriving the all-user fusion rule.
+John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge University Press, 2018. The [learning guide](../learning/README.md) uses the author's draft for states and measurements before deriving the all-user fusion rule.
 
 These comparisons are limited to the indicated models and results. They make no claim of exhaustive priority.

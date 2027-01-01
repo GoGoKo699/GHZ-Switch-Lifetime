@@ -4,7 +4,7 @@
 
 ## Starting point
 
-Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/`watrous/TQI/TQI.pdf), the author's 2018 draft, §§2.1.2–2.1.3 on quantum states and reduced states, then §2.3.1 on measurements. The switch uses both sides of a maximally entangled state. A measurement on the central halves prepares a corresponding state for the distant users.
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), the author's 2018 draft, §§2.1.2–2.1.3 on quantum states and reduced states, then §2.3.1 on measurements. The switch uses both sides of a maximally entangled state. A measurement on the central halves prepares a corresponding state for the distant users.
 
 For three arms, project the switch onto the equal positive superposition of 010 and 101. Only those two strings survive on the users' side. Each surviving term has unnormalized amplitude 1/4, so that particular result has probability 1/8. A flip on the middle user gives the standard three-party plus state. The seven other results also allow known corrections. Work through this calculation before accepting the scheduling rule that one live pair on each arm suffices.
 
